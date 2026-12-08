@@ -98,6 +98,15 @@ accountable for the chunking, the tests and honest reporting of failure rates.
 
 ## Use of AI tools
 
-<!-- Complete this yourself before submitting. Be specific. -->
-- Claude Code (Anthropic) was used to plan the design through Q&A and to generate the initial project scaffold (module structure, first versions of the code and tests). I reviewed, ran and modified the code, and I can explain every part of it.
-- _Add any other tools, and what you used each for._
+I used **Claude Code (Anthropic, Claude Opus model)** throughout this project. What it did, and what I decided:
+
+| Part of the work | What Claude did | What I did |
+|---|---|---|
+| Design | Questioned me on each design choice and proposed options with trade-offs | Chose the document (PSR 2021), the chapters, TF-IDF as the core, embeddings as the comparison, the thresholds approach and the scoring rubric |
+| Code | Wrote the code and unit tests in `src/`, `eval/`, `tests/`, `cli.py` and `app.py`, and debugged the OCR and chunking against the real PDF | Reviewed and ran it; asked for changes (e.g. adding Chapter 13 for sick leave) |
+| OCR and data | Ran the OCR (RapidOCR) and chunking, and checked rule boundaries | Supplied the PDF |
+| Test questions | Drafted the 40 questions and proposed each expected rule number from the extracted text | [Confirm: I checked every expected rule number against the PDF before the split] |
+| Evaluation | Ran the dev/test evaluation, and built TF-IDF v2 (stemming) after v1's test results, tuning it on the dev set only | Chose to build v2 and keep v1 unchanged for comparison |
+| Explanation | Wrote a walkthrough of how the code works | Studied it so that I can explain any part of the code |
+
+Every reported number comes from running `python -m eval.run_eval`, not from the AI. Mistakes in the code or results are my responsibility.
