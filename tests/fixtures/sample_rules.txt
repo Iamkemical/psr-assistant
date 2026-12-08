@@ -1,0 +1,37 @@
+FICTIONAL TEST FIXTURE - NOT THE REAL PUBLIC SERVICE RULES.
+Rule numbers and wording are invented for unit tests only. Never cite them.
+
+TABLE OF CONTENTS
+Chapter 2 Appointments ........ 1
+
+CHAPTER 2
+APPOINTMENTS
+
+SECTION 1 - GENERAL
+020101 - Appointments to posts shall be made on merit following public
+advertisement of the vacancy.
+020102 - A candidate shall present a birth certificate or sworn declaration
+of age before appointment.
+
+CHAPTER 3
+DISCIPLINE
+
+SECTION 1 - QUERIES
+030101 - Where an officer is alleged to have committed misconduct, the officer
+shall be issued a query and given an opportunity to reply in writing.
+030102 - An officer may be suspended pending investigation of serious misconduct.
+
+CHAPTER 12
+LEAVE
+
+SECTION 1 - ANNUAL LEAVE
+120101 - An officer shall be entitled to annual leave of thirty working days in
+each leave year.
+120102 - Annual leave not taken within the leave year shall lapse unless
+deferred in writing by the supervisor.
+
+SECTION 2 - MATERNITY LEAVE
+120201 - A female officer who is pregnant shall be entitled to a period of
+sixteen weeks with full pay. The period may begin up to four weeks before the
+expected date of delivery. A medical certificate shall be produced. The officer
+shall resume duty at the end of the period.

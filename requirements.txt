@@ -1,0 +1,7 @@
+# Core (TF-IDF assistant, evaluation, tests).
+# After installing, pin exact versions for the submission:  pip freeze > requirements.lock.txt
+numpy>=1.26
+scikit-learn>=1.4
+pypdf>=4.0
+matplotlib>=3.8
+pytest>=8.0

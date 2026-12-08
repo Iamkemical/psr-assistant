@@ -1,0 +1,3 @@
+# Embedding comparison and the Streamlit demo page.
+sentence-transformers>=3.0
+streamlit>=1.35

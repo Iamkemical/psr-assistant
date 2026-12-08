@@ -1,0 +1,9 @@
+[project]
+name = "psr-assistant"
+version = "0.1.0"
+description = "ATI 801 Assignment 2 Option C: an assistant that answers only from the Public Service Rules 2021"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
